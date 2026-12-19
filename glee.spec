@@ -5,7 +5,7 @@
 
 Name:          glee
 Version:       5.4.0
-Release:       3
+Release:       4
 Summary:       GL Easy Extension library
 Group:         System/X11
 License:       BSD
@@ -66,8 +66,8 @@ and header files need for development.
 
 %prep
 %setup -q -c
-%patch0 -p0
-%patch1 -p1
+%patch 0 -p0
+%patch 1 -p1
 
 chmod -x readme.txt extensionList.txt
 
